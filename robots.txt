@@ -1,0 +1,38 @@
+# knownand.com robots.txt (generated 2026-12-11; structure reused from oblique.so)
+# Every public page is open to search engines and to AI search and answer engines.
+# Model-training crawlers have their own group. They are allowed, as on oblique.so.
+# To stay in search and AI answers but out of model training, change that group's "Allow: /" to "Disallow: /".
+
+# Search engines
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /api/
+
+# AI search and answer engines
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+
+# Model training
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+Allow: /
+Disallow: /api/
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://knownand.com/sitemap.xml

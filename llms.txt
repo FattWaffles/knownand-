@@ -1,0 +1,32 @@
+# known &
+
+> Design studio for independent trades: websites, brand identities, vehicle graphics and crew apparel graphics for HVAC, plumbing, electrical and roofing businesses across the United States.
+
+known & is a design studio. It works remotely with owners anywhere in the United States. Project images on the site are studio concepts (fictional companies, illustrated), not client work. known & designs graphics and does not print or install vehicle wraps.
+
+## Services
+- [Website design for contractors](https://knownand.com/website-design/): what an owner can commission, what we need, which pages customers use, how inquiries work
+- [HVAC website design for heating and cooling contractors](https://knownand.com/website-design/hvac/): Separate no-cool calls from replacement estimates and tune-ups, and show coverage before anyone has to ask.
+- [Web design for plumbers: urgent calls and scheduled work](https://knownand.com/website-design/plumbing/): Tell a burst pipe from a water-heater quote, and route each by the hours you actually keep.
+- [Electrician website design: panel upgrades, EV chargers, troubleshooting](https://knownand.com/website-design/electrical/): Panel upgrades, EV chargers and troubleshooting, each with an estimate question that finds the scope.
+- [Roofing website design: repairs, replacements and inspections](https://knownand.com/website-design/roofing/): Repairs, replacements and inspections, a gallery labelled by scope, and an estimate path for any roof.
+- [Branding, vehicle graphics and crew apparel](https://knownand.com/branding-vehicle-graphics/): identity, vehicle graphics and apparel artwork; design only, not fabrication
+
+## Articles
+- [Building known &: taking one contractor identity from the truck to the website](https://knownand.com/blog/building-known-and-truck-to-website/): A studio build note. Which type, colours, service language and details should carry from a vehicle to a mobile site, using our House Finch launch concept.
+- [How to build a roofing project gallery that helps homeowners request an estimate](https://knownand.com/blog/roofing-project-gallery-estimate-requests/): Homeowners look at a roofing gallery to answer one question: have you worked on a roof like mine? A project card that answers it, and how to show a repair versus a full replacement.
+- [What belongs on an HVAC website before summer call volume picks up](https://knownand.com/blog/hvac-website-before-summer-call-volume/): A homeowner with a dead air conditioner is asking four questions at once. Here is what an HVAC website should answer on one phone screen, with sample button copy.
+- [What to ask on an electrician's estimate form](https://knownand.com/blog/electrician-estimate-form-questions/): An EV charger request and a panel upgrade request need different questions. A short sample form, which fields can be optional, and what can wait for the follow-up call.
+- [What to put on a plumbing van so people can read it from the curb](https://knownand.com/blog/plumbing-van-lettering-readable-from-curb/): Name first, trade second, contact third. A design study using our Sunday Supply concept, with notes on seams, wheel arches and what a wrap installer needs from you.
+
+## Studio concepts
+- [Night Shift Electric](https://knownand.com/work/night-shift-electric/): A navy and yellow identity for an imagined electrical contractor, tested where most vans actually spend their day: an ordinary parking lot.
+- [Sunday Supply Plumbing](https://knownand.com/work/sunday-supply-plumbing/): A green and cream wrap concept that shows how a graphic has to work across seams, a wheel arch and a corner.
+- [House Finch Heating & Air](https://knownand.com/work/house-finch-heating-air/): A cream and vermilion identity designed for the place an HVAC van is most often seen: a customer's driveway.
+- [Gable Field Roofing](https://knownand.com/work/gable-field-roofing/): A plain, durable identity for a roofer, shown where roofing trucks work: in front of an active reroof.
+
+## Studio
+- [About and process](https://knownand.com/about/)
+- [Get a project quote](https://knownand.com/quote/)
+
+Full text: https://knownand.com/llms-full.txt

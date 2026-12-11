@@ -1,0 +1,453 @@
+# known &: full public text
+Source: https://knownand.com/ · generated 2026-12-11 from the published content only.
+
+Design studio for independent trades: websites, brand identities, vehicle graphics and crew apparel graphics for HVAC, plumbing, electrical and roofing businesses across the United States.
+
+---
+
+## HVAC website design for heating and cooling contractors
+URL: https://knownand.com/website-design/hvac/
+
+A homeowner with no heat and a homeowner planning a new system are different visitors. We design HVAC websites that send each one to the right next step.
+
+### Three reasons people contact an HVAC company
+
+Most HVAC sites have one "Contact us" button for every visitor. The office then sorts it out on the phone. We design the site to do that sorting first.
+Repair. Something has stopped working. They want to know if you cover their area and how soon someone can come. The page leads with a call or booking button and the honest next availability.
+Replacement estimate. The system is old, or a technician has said it needs replacing. They want to know you do in-home estimates and what happens on that visit. The page leads with a short estimate form.
+Maintenance. They want a tune-up or a plan. The page leads with booking, or with what the plan includes.
+
+### What a phone visitor checks, in the order they check it
+
+We plan the first mobile screen around four questions: Do you come to my town? Can you come soon? Is this a repair or a sales conversation? How do I reach you now? Coverage is listed by town or ZIP code, not by radius. Availability shows only what the office can keep true: a connected booking tool, a line updated each morning, or plain phone hours.
+
+---
+
+## Web design for plumbers: urgent calls and scheduled work
+URL: https://knownand.com/website-design/plumbing/
+
+Water on the floor and a planned water-heater swap should not land in the same inbox. We design plumbing websites that tell urgent work from scheduled projects.
+
+### Urgent work and scheduled projects are different visits
+
+An urgent plumbing visitor has a leak, a backup or no hot water, and is deciding in seconds whether to call you. A scheduled-project visitor is comparing companies for a water heater, a repipe, a fixture install or a remodel, and will read. The site gives each its own path from the first screen.
+
+### Routing by your real availability
+
+Routing only works if it matches how the business runs. We start by asking the owner a few plain questions: Do you take after-hours calls? Who answers? Which days do you book estimates? Then the site follows the answers:
+If you answer urgent calls after hours, the call button stays at the top at night and says so.
+If you don't, the page says when the line opens and offers a message form, rather than a button that rings out.
+Scheduled projects go to a short request form that asks what the project is, the property ZIP and a preferred time to talk.
+The site can change what it shows by time of day, but only if the owner confirms the hours. We never publish "24/7" for a shop that isn't.
+
+---
+
+## Electrician website design: panel upgrades, EV chargers, troubleshooting
+URL: https://knownand.com/website-design/electrical/
+
+Homeowners rarely know the words for electrical work. We design electrician websites that explain the job in their terms and ask the one question that tells you its size.
+
+### Pages named after the jobs people ask for
+
+We organise an electrician's site around the requests that bring in the work you want:
+Panel upgrades. Often triggered by someone else: an inspector, a solar installer, a new heat pump. The page explains when people are told they need one and what the estimate visit involves.
+EV charger installation. A new car owner with a clear goal and little electrical knowledge. The page explains what you will need to know and what you will check on site.
+Troubleshooting. Breakers tripping, outlets dead, lights flickering. The page tells them how to reach you and what to say, and leaves diagnosis to the electrician.
+
+### A sample estimate question
+
+For an EV charger request, one question does a lot of the scoping:Roughly how far is your parking spot from your electrical panel?Same wall · Same floor · Other side of the house · Not sureIt is easy to answer, "not sure" is allowed, and it tells the electrician before the call whether the run is likely short or long. Panel amperage and wiring age can wait for the visit.
+
+---
+
+## Roofing website design: repairs, replacements and inspections
+URL: https://knownand.com/website-design/roofing/
+
+Homeowners look at a roofer's website to answer one question: have you worked on a roof like mine? We design roofing sites around that question and a clear estimate path.
+
+### Repair, replacement or inspection
+
+Repair. A leak, missing shingles, storm damage. They want to know how quickly you can look at it. The page leads with a request form that accepts a phone photo.
+Replacement estimate. The roof is old, or they are planning ahead. They want to see similar finished roofs and understand the estimate visit.
+Inspection. Buying or selling a house, an insurance question, or just peace of mind. The page explains what an inspection covers and how they get the result.
+
+### A gallery that answers "a roof like mine?"
+
+Each project card shows the scope (repair or full replacement), the roof type when it is known, the house shape, the town or neighbourhood when the owner has permission, and before, during and after photos. Every card ends with "Request an estimate for a similar roof". Location and material appear only when verified.
+
+### An estimate path for someone who doesn't know their roof
+
+Most homeowners cannot name their roofing material, so the form never asks them to. It asks what the roof looks like (flat-ish shingles, layered shingles, tiles, metal, flat roof, not sure), what is going on, and for an optional phone photo from the street. The roofer identifies the material on the visit.
+
+---
+
+## Building known &: taking one contractor identity from the truck to the website
+URL: https://knownand.com/blog/building-known-and-truck-to-website/
+By known & · Published 2026-12-11
+
+**The short answer:** five things should carry from a contractor's truck to their website unchanged: the name lock-up, one strong colour, the typeface, the words used for services, and one recognisable detail. If those match, a homeowner who saw the truck in a neighbour's driveway knows they have found the same company when the site loads.
+
+## Why we started here
+
+We built known & to design websites, brand identities, vehicle graphics and crew apparel graphics for independent trades. The most common problem we expect to see is simple: the truck and the website look like two different businesses. The truck was lettered by one shop, the site came from a template, the shirts came from somewhere else.
+
+For launch we made four studio concepts. **None of them is a real company**; each is an illustration that lets us show our design decisions. This note follows one of them, House Finch Heating & Air, from van to phone. Every application below is a proposal, not delivered work.
+
+## What carries over, and what changes
+
+**1. The name lock-up.** On the van, HOUSE FINCH sits large, HEATING & AIR sits small and spaced beneath it. The website header uses the same lock-up, not a retyped version in a different font. Recognition depends on shape, not just on spelling.
+
+**2. One strong colour.** The van is cream and vermilion. On the site, cream is the background and vermilion is reserved for actions: the call button, the estimate button. Because the colour only appears where you can tap, it does double duty: brand and instruction.
+
+**3. The typeface.** If the van uses a heavy condensed letter, the site's headings use it too. Body text can be a plain, readable face; the headings carry the identity.
+
+**4. The service language.** The van says HEATING & AIR. The site should say "heating and air conditioning repair", "replacement" and "tune-ups" in the same plain words a homeowner would search for, not internal jargon like "comfort solutions".
+
+**5. One recognisable detail.** For House Finch, it is the bird. On the van it sits on the rear panel; on the site it becomes the favicon, the header mark and a small graphic beside the phone number. A homeowner may forget the name; they rarely forget the drawing.
+
+## What does not need to carry over
+
+The stripes that run the length of the van are a vehicle device; they give a moving van direction. On a phone screen they would be decoration taking space from the answers. We kept them off the site, except as a thin rule at the top of the footer.
+
+## The proposed set
+
+For House Finch we would propose:
+
+- **Website:** cream background, vermilion buttons, the lock-up in the header, three clear doors for repair, replacement and maintenance.
+- **Van:** the concept shown here.
+- **Crew apparel graphics:** the bird on the chest, HOUSE FINCH across the back, in one colour, so it works on embroidery or a single-colour screen print.
+- **Yard sign:** the lock-up and one contact line.
+
+These are concepts. Printing, embroidery and installation would be done by the owner's chosen suppliers from files we prepare.
+
+## Next step
+
+Read how this applies to a [website-only project](/website-design/) or a full [brand and vehicle graphics](/branding-vehicle-graphics/) project, or see all four [studio concepts](/work/). When you are ready, [get a project quote](/quote/).
+
+---
+
+## How to build a roofing project gallery that helps homeowners request an estimate
+URL: https://knownand.com/blog/roofing-project-gallery-estimate-requests/
+By known & · Published 2026-12-11
+
+**The short answer:** organise a roofing gallery around the homeowner's question, "Have you worked on a roof like mine?" Each project card should say what the job was (repair or replacement), the roof type if known, where it was if you have permission, and end with a link to request an estimate for a similar job.
+
+## Start with the homeowner's question
+
+A homeowner looking at a roofer's photos is not admiring craftsmanship. They are matching. They want to see a house that looks like theirs, a problem that sounds like theirs, and evidence the company has done it before.
+
+A wall of forty unlabelled roof photos does not help them match. Ten well-labelled projects do.
+
+## Anatomy of a useful project card
+
+We use **Gable Field Roofing, a fictional company and a studio concept**, to show the parts. Every detail below is an example, not a record of a real job.
+
+![Gable Field Roofing concept truck in front of an active reroof](/assets/img/gable-field-roofing-truck-reroof-960.webp)
+
+| Part | Example | Why it helps |
+|---|---|---|
+| Scope | Full tear-off and replacement | Separates big projects from repairs |
+| Roof type | Architectural asphalt shingle, if known | Lets a homeowner match their own roof |
+| House | Single-storey ranch, low-pitch gable | Most homeowners recognise their house shape before their material |
+| Location | Town or neighbourhood, with the owner's permission | Shows you work nearby, without exposing an address |
+| Photos | Before, during, after | The "during" photo shows the work, not just the result |
+| Next step | "Request an estimate for a similar roof" | Turns looking into asking |
+
+Only publish a location, roof type or material when it is verified and the homeowner has agreed. "Roof type not recorded" is better than a guess.
+
+## Showing a repair versus a full replacement
+
+Homeowners often do not know which one they need. The gallery can teach them the difference by labelling it clearly:
+
+- **Repair:** a defined area. Show the damaged section close up and the patched section after. Say what was fixed: flashing around a chimney, a section of missing shingles, a leak at a vent.
+- **Full replacement:** the whole roof. Show the house from the street before and after, and one photo of the tear-off in progress.
+
+Use a filter or two simple headings, Repairs and Replacements, rather than one mixed grid.
+
+## An estimate path for someone who doesn't know their roof
+
+Many homeowners cannot name their roofing material. The estimate form should not require them to. Offer choices they can answer by looking out of a window:
+
+- **What does your roof look like?** *(flat-ish shingles, shingles with a layered look, tiles, metal panels, flat roof, not sure)*
+- **What's going on?** *(leak or visible damage, storm damage, getting old, buying or selling a house, not sure)*
+- **Photos** *(optional; a phone photo from the street is fine)*
+
+Then the roofer identifies the material on the inspection.
+
+## Next step
+
+A gallery is most useful as part of a site built around estimates. See [roofing website design](/website-design/roofing/), look at the [Gable Field concept](/work/gable-field-roofing/), or [request a roofing website estimate](/quote/?service=roofing-website).
+
+---
+
+## What belongs on an HVAC website before summer call volume picks up
+URL: https://knownand.com/blog/hvac-website-before-summer-call-volume/
+By known & · Published 2026-12-11
+
+**The short answer:** before the first hot week, an HVAC website needs four things on the first phone screen: where you work, when you can actually come, whether this is a repair or a replacement conversation, and one contact path that works with a thumb. Everything else can sit lower on the page.
+
+## One visit, start to finish
+
+It is a Saturday afternoon in late June. The upstairs of a house is warm and the air conditioner is blowing but not cooling. The homeowner searches on a phone, taps an HVAC company's result, and gives the page a few seconds.
+
+They are not reading. They are checking four things, roughly in this order:
+
+1. **Do you come to my area?**
+2. **Can you come soon?**
+3. **Is this a repair, or are you going to sell me a new system?**
+4. **How do I reach you right now?**
+
+A website that answers all four on the first screen keeps the visit. One that answers none of them sends the homeowner back to the search results.
+
+## 1. Service coverage: say it in places, not in miles
+
+"Serving the greater metro area" does not answer the question. The homeowner knows their town or ZIP code, not your radius. List the towns or counties you actually cover, and put a short line near the top:
+
+> Repairs and installs in Decatur, Tucker, Avondale Estates and Stone Mountain.
+
+If coverage is complicated, a ZIP code check is better than a long list. What matters is that someone outside your area finds out in one second, not after filling in a form.
+
+## 2. Availability: only what is true today
+
+Homeowners in a hot house want to know whether calling will get someone out today, tomorrow or next week. The honest answer changes with the weather, so the website should show the version the office can keep up to date:
+
+- **Best:** a booking tool connected to your real schedule, showing the next open slot.
+- **Good:** a single line the office edits each morning: "Next repair visits: Monday morning."
+- **Acceptable:** hours for the phone line and a plain statement of how you handle no-cool calls.
+
+Never publish a promise like "same-day service" that the schedule cannot keep in July. The homeowner who calls on the strength of it and gets Thursday will not book again.
+
+## 3. Repair, replacement or maintenance: three different visitors
+
+A homeowner with a broken system and a homeowner planning a replacement need different things. Put three clear doors on the page:
+
+| Visitor | What they want to know | Where the button goes |
+|---|---|---|
+| Repair | Can someone come, and what does a visit cost to start? | Call or book a repair visit |
+| Replacement | Will you give an estimate in person, and how long does it take? | Short estimate request form |
+| Maintenance | Do you offer tune-ups or a plan? | Booking or plan sign-up page |
+
+Separating them helps the office, too: a replacement estimate request is a different job, for a different person, than a no-cool call.
+
+## 4. A contact path that works with one thumb
+
+On a phone the call button should be visible without scrolling and should not be hidden behind a menu. Use button copy that says what will happen:
+
+- **"Call for a repair visit"** rather than "Contact us"
+- **"Request a replacement estimate"** rather than "Get started"
+- **"Book a tune-up"** rather than "Learn more"
+
+If you take text messages, say so. If the phone is answered by a service after hours, say that too.
+
+## A worked example
+
+Here is the first screen we would sketch for an HVAC contractor, using our House Finch concept:
+
+House Finch Heating & AirRepairs, replacements and tune-ups in Decatur, Tucker and Stone Mountain.
+Next repair visits: Monday morning
+Call for a repair visit
+Request a replacement estimate
+Book a tune-up
+
+House Finch is a fictional company we use as a design study; the towns and the availability line are placeholders a real owner would replace with their own.
+
+## What can wait
+
+Company history, a full list of brands you service, financing details and long FAQs are all useful, lower on the page or on their own pages. None of them should push the four answers off the first screen.
+
+## Next step
+
+If your current site does not answer those four questions on a phone, we can plan one that does. See how we approach [HVAC website design](/website-design/hvac/), or [get a project quote](/quote/?service=hvac-website).
+
+---
+
+## What to ask on an electrician's estimate form
+URL: https://knownand.com/blog/electrician-estimate-form-questions/
+By known & · Published 2026-12-11
+
+**The short answer:** ask for the least you need to call back with a sensible next step: contact details, the address or ZIP, what they want done, and one or two scope questions that change the job. Make photos optional. Leave everything a homeowner cannot answer, such as amperage they have never checked, for the follow-up.
+
+This article is about intake and design, not electrical advice. What counts as a code question, a permit question or a safe installation is for a licensed electrician to decide on the job.
+
+## Two people, two different requests
+
+**Request one:** a homeowner has just bought an electric car and wants a charger in the garage. They know the car, they know where they park, and they probably do not know what size their electrical panel is.
+
+**Request two:** a homeowner has been told by an inspector, a solar installer or another contractor that they "need a panel upgrade." They may have a photo of the panel label, or they may only have the phrase.
+
+Both are estimate requests. If the form treats them the same, the electrician gets two vague messages and has to call both people to find out the basics.
+
+## A short sample form
+
+Start with a choice, then ask only the questions that matter for that choice.
+
+**What do you need?**
+- EV charger installation
+- Panel upgrade or replacement
+- Something isn't working (troubleshooting)
+- Other project
+
+**If EV charger:**
+- Where would the charger go? *(garage, driveway, carport, not sure)*
+- Roughly how far is that from your electrical panel? *(same wall, same floor, other side of the house, not sure)*
+- Do you already have the charger? *(yes, no, want a recommendation)*
+
+**If panel upgrade:**
+- Why are you upgrading? *(told by inspector or contractor, adding solar, EV, heat pump or other large load, old or damaged panel, not sure)*
+- Photo of the panel and its label *(optional)*
+
+**Everyone:**
+- Name, phone or email, and the property ZIP code
+- Anything else we should know *(optional)*
+
+That is it. Five to eight answers, most of them taps.
+
+## Which fields can be optional
+
+- **Photos.** Useful, never required. Many people will not have a good photo in the moment, and a required upload is a common reason to abandon a form.
+- **Distance from the panel.** Offer "not sure". The answer helps scope, but a guess is fine.
+- **Budget.** Most homeowners do not know what an electrical job costs. Asking them to pick a range before they have spoken to you can lose good leads.
+
+## What can wait for follow-up
+
+Panel amperage, the age of the wiring, whether the utility needs to be involved, permit questions and exact charger specifications are all things the electrician will confirm. Asking the homeowner to supply them on a form mostly produces wrong answers and abandoned forms.
+
+## The sample scope question that does the most work
+
+If you only add one scope question, add this one for EV chargers:
+
+> **Roughly how far is the parking spot from your electrical panel?**
+
+It is easy to answer, "not sure" is acceptable, and it is a strong first signal of whether the job is short and simple or longer and more involved.
+
+## Next step
+
+The form is one part of a site that should also explain your services and your area plainly. See [electrician website design](/website-design/electrical/), or [get a project quote](/quote/?service=electrical-website) and tell us what kind of work you want more of.
+
+---
+
+## What to put on a plumbing van so people can read it from the curb
+URL: https://knownand.com/blog/plumbing-van-lettering-readable-from-curb/
+By known & · Published 2026-12-11
+
+**The short answer:** put three things on a plumbing van, in this order of size: the company name, the word "plumbing", and one way to reach you. Keep all three clear of the wheel arches and door seams, and repeat the full lock-up on the back doors. Everything else is optional.
+
+## A labeled design study
+
+The van in this article is **Sunday Supply Plumbing, a fictional company we designed as a studio concept**. The photograph is an illustration. We use it because it shows a real problem: a van is not a flat rectangle.
+
+![Sunday Supply Plumbing concept van with an installer at the rear wheel arch](/assets/img/sunday-supply-plumbing-van-wrap-install-960.webp)
+
+## Reading order: name, trade, contact
+
+Someone on the sidewalk or in the next lane has a few seconds, at a distance, often at an angle. They will take in one thing clearly and maybe a second. Decide what those are.
+
+1. **The name, largest.** This is what you want them to remember and search for later. On Sunday Supply it is set in large cream capitals high on the side panel.
+2. **The trade, smaller but plain.** "Plumbing" in spaced capitals underneath. A name alone can be anything; a name plus a trade tells a homeowner when to think of you.
+3. **One contact detail.** A web address or a phone number, not both at the same size, and never a paragraph of services. If you list six services, nobody reads any of them.
+
+## Where seams and wheel arches interrupt
+
+Every van has places where lettering breaks:
+
+- **Wheel arches** cut into the lower panels. Keep words above the arch line; let only colour or a graphic run into it.
+- **Door seams and handles** split the side into sections. A word that straddles the sliding-door seam will open into two pieces every time the door opens.
+- **The rear corner** wraps from the side to the back. On Sunday Supply the pipe graphic is designed to turn that corner on purpose, so the break looks intended rather than accidental.
+- **Rivets, ribs and trim** on some vans make thin letters unreadable. Heavier letters and bigger shapes survive.
+
+In the photograph the installer is working vinyl into the wheel-arch area by hand. That is exactly where a careless layout puts words.
+
+## The back doors are their own sign
+
+The driver behind your van at a red light has the longest look of anyone. Give the back doors a complete lock-up, name, trade and contact, not the tail end of the side graphic.
+
+## Concept image versus production specifications
+
+A concept image like ours shows the idea. It is not a file a wrap shop can print. Before anything is printed, an installer will need:
+
+- The exact vehicle make, model, year, roof height and wheelbase.
+- A measured template of that vehicle, panel by panel.
+- Artwork for each panel with bleed, and the areas to keep clear (handles, lights, fuel door).
+- Colour references the print shop can match, and approval of a printed proof.
+
+known & designs the graphics and prepares the artwork. We do not print or install vinyl; your local wrap shop or sign maker does that, and we can prepare files to their requirements.
+
+## Next step
+
+If your van and your website look like two different companies, start with the [branding and vehicle graphics](/branding-vehicle-graphics/) service, or see how the same identity carries to [web design for plumbers](/website-design/plumbing/). Then [get a project quote](/quote/?service=vehicle-graphics).
+
+---
+
+## Night Shift Electric (studio concept)
+URL: https://knownand.com/work/night-shift-electric/
+
+Night Shift Electric is a studio concept by known &. There is no Night Shift Electric company, no crew and no installed wrap. The van in the photograph is an illustration we made to test the identity in a plain setting, and nothing here reports a business result.
+
+## The problem we set ourselves
+
+An electrician's van is parked far more than it is driven. It sits outside a supply house, a job site or a lot like this one, with nobody looking at it on purpose. We wanted an identity that still reads in that moment: a flat grey sky, a casual angle, the van off to one side of the frame.
+
+## What the design does
+
+- **One colour pair, used at full strength.** Navy body, yellow lettering and one yellow wedge at the rear. Yellow on navy holds its contrast in overcast light, which washes out softer palettes.
+- **The name runs where the panel is flattest.** NIGHT SHIFT sits high on the side panel, above the sliding-door handle and clear of the wheel arch, so a door seam is the only interruption.
+- **The trade is the second line.** ELECTRIC is set smaller beneath the name. A passer-by reads the name first and the trade a beat later, which is the order we want them to remember.
+- **The wedge carries the brand at a distance.** From further away than anyone can read the name, the yellow wedge is still visible. On the website the same wedge becomes the shape behind the call button.
+
+## Carrying it to a website
+
+On a phone the van's navy becomes the header, the yellow becomes the one action colour, and the first line of copy names the services a homeowner actually searches for: panel upgrades, EV chargers and troubleshooting. Read how we would plan that site on [electrician website design](/website-design/electrical/), and the intake side in [what to ask on an electrician's estimate form](/blog/electrician-estimate-form-questions/).
+
+---
+
+## Sunday Supply Plumbing (studio concept)
+URL: https://knownand.com/work/sunday-supply-plumbing/
+
+Sunday Supply Plumbing is a studio concept by known &. The photograph is an illustration: there is no Sunday Supply company, the installer is not a member of our team, and known & designs graphics rather than installing vinyl. We use the image because it shows something a flat mock-up hides: a van is a three-dimensional object with seams, handles and a wheel arch in the way.
+
+## What the design does
+
+- **A pipe that turns the corner.** The cream pipe graphic runs along the side and bends around the rear corner onto the back doors. It ties the two faces of the van together, so a driver behind it and a neighbour beside it see the same company.
+- **Name, trade, then contact.** SUNDAY SUPPLY is the largest element; PLUMBING sits below in spaced capitals. In a production file the phone number and web address would take the third position, below and behind the name.
+- **Clear of the wheel arch.** The lettering sits above the arch and the lower body line. The installer in the image is working vinyl into exactly the area a careless layout would put words into.
+- **The back doors repeat the name.** The rear is what a following driver reads at a stop, so it carries its own complete lock-up rather than a fragment.
+
+## Concept versus production file
+
+A concept image proves the idea. A wrap installer needs more: the exact vehicle model and year, a measured template, bleed, panel-by-panel artwork, and the colour references the print shop will match. Our article [what to put on a plumbing van so people can read it from the curb](/blog/plumbing-van-lettering-readable-from-curb/) separates the two. For the website side, see [web design for plumbers](/website-design/plumbing/) and our [branding and vehicle graphics](/branding-vehicle-graphics/) service.
+
+---
+
+## House Finch Heating & Air (studio concept)
+URL: https://knownand.com/work/house-finch-heating-air/
+
+House Finch Heating & Air is a studio concept by known &. The van and the driveway are an illustration. There is no House Finch company and no wrapped vehicle, and the page reports no business result.
+
+## Designed for the curb
+
+When an HVAC company is on a job, its van is parked in a driveway for an hour or more, side-on to the street. Neighbours walk past it. That is the reading distance we designed for: across a lawn, from the sidewalk.
+
+- **Warm cream body, one strong colour.** Most vans in a residential street are white, black or silver. Cream with vermilion stands apart without looking like a fire truck.
+- **A name a neighbour can repeat.** HOUSE FINCH is short, plain and visual. HEATING & AIR is set smaller and spaced, so the trade is unmistakable.
+- **The bird is the mark.** It sits on the rear panel, at eye height from the sidewalk, and its tail becomes the three stripes that run forward to the front wheel. The stripes give the eye a line to follow back to the name.
+
+## On the website
+
+The same vermilion is the button colour on the phone; the bird is the favicon and the header mark. The first screen separates the three reasons people contact an HVAC company: a repair, a replacement estimate and maintenance. See [HVAC website design](/website-design/hvac/) and [what belongs on an HVAC website before summer](/blog/hvac-website-before-summer-call-volume/).
+
+---
+
+## Gable Field Roofing (studio concept)
+URL: https://knownand.com/work/gable-field-roofing/
+
+Gable Field Roofing is a studio concept by known &. The scene is an illustration, not a documented job: there is no Gable Field company, no crew we employ and no roof we inspected. We describe it so the design decisions are visible.
+
+## What the design does
+
+- **A roof line as the mark.** The red chevron above the name is the simplest drawing of a gable. It survives a dirty truck door, a hard-hat sticker and a 16-pixel favicon.
+- **Dark green on white.** A roofing truck gets dusty and scuffed. Dark green on a white work truck stays legible when the truck is not clean, and it does not compete with the brightly printed shingle bundles that sit in every driveway.
+- **The door is the billboard.** On a pickup there is little flat panel. The full lock-up fits the door, and the trade is spelled out, because "Gable Field" alone could be a landscaper.
+
+## Why the whole scene matters
+
+A crop that shows only the truck door would lose the point. A homeowner choosing a roofer wants to see work on a house like theirs, so a roofing site's gallery should show the scope (tear-off, partial repair, full replacement), the roof type when it is known, and where the job was, when the owner has permission to say. Read [how to build a roofing project gallery](/blog/roofing-project-gallery-estimate-requests/) and [roofing website design](/website-design/roofing/).
